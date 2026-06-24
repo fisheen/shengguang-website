@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>业务范围 - 四川晟光建设</title>
+    <meta name="description" content="四川晟光建设业务范围：建筑工程、公路工程、市政公用、水利水电施工总承包及12项专业承包">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .process-steps {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1.5rem;
+        }
+        .ps-item { text-align: center; }
+        .ps-num {
+            width: 56px; height: 56px; background: #E85D04; color: #fff; border-radius: 50%;
+            margin: 0 auto 0.8rem; display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; font-weight: 800;
+        }
+        .ps-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; color: #1a1a2e; }
+        .ps-desc { font-size: 0.85rem; color: #888; line-height: 1.6; }
+        .promise-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;
+        }
+        .promise-item {
+            background: #f8f9fb; padding: 1.5rem; border-radius: 8px; text-align: center; transition: transform 0.2s;
+        }
+        .promise-item:hover { transform: translateY(-2px); }
+        .promise-icon { font-size: 2rem; margin-bottom: 0.5rem; color: #E85D04; }
+        .promise-text { font-size: 1rem; font-weight: 600; color: #1a1a2e; }
+        .zc-card {
+            background: #fff; border-radius: 10px; box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+            padding: 2rem; margin-bottom: 1.5rem; border-left: 5px solid #E85D04;
+        }
+        .zc-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem;
+        }
+        .zc-item {
+            background: #f8f9fb; padding: 1rem; border-radius: 6px; text-align: center;
+            font-size: 0.88rem; color: #555;
+        }
+        .zc-item strong { display: block; color: #E85D04; margin-bottom: 0.3rem; }
+        .iso-card {
+            background: linear-gradient(135deg, #1565C0, #2196F3); border-radius: 10px;
+            padding: 2rem; color: #fff; margin-bottom: 2rem; text-align: center;
+        }
+        .iso-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+        .iso-item { background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 8px; }
+        .iso-item h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+        .iso-item p { font-size: 0.82rem; opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span class="logo-mark">SG</span>晟光建设</a>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">公司简介</a></li>
+                <li><a href="culture.html">企业文化</a></li>
+                <li><a href="services.html" class="active">业务范围</a></li>
+                <li><a href="advantages.html">核心优势</a></li>
+                <li><a href="cases.html">成功案例</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div>
+            <h1 class="page-title">业务范围</h1>
+            <p class="page-subtitle">工程施工 + 配套服务，资质齐全，专业可靠</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h2 class="section-title mb-3">工程施工能力</h2>
+
+        <!-- 总承包 -->
+        <h3 style="color:#E85D04;margin-bottom:1rem;">总承包资质（4 项）</h3>
+        <div class="card-grid mb-3">
+            <div class="card">
+                <div class="card-icon">🏗️</div>
+                <h3 class="card-title">建筑工程</h3>
+                <p class="card-desc">施工总承包二级<br>证书号：D351877325<br>发证机关：阿坝州住房和城乡建设局</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛣️</div>
+                <h3 class="card-title">公路工程</h3>
+                <p class="card-desc">施工总承包二级<br>证书号：D251154263<br>发证机关：四川省住房和城乡建设厅</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🏙️</div>
+                <h3 class="card-title">市政公用工程</h3>
+                <p class="card-desc">施工总承包二级<br>证书号：D251154263<br>发证机关：四川省住房和城乡建设厅</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">💧</div>
+                <h3 class="card-title">水利水电工程</h3>
+                <p class="card-desc">施工总承包二级<br>证书号：D251154263<br>发证机关：四川省住房和城乡建设厅</p>
+            </div>
+        </div>
+
+        <!-- 专业承包 -->
+        <h3 style="color:#E85D04;margin-bottom:1rem;">专业承包资质（12 项）</h3>
+        <div class="zc-grid mb-3">
+            <div class="zc-item"><strong>桥梁工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>隧道工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>古建筑工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>环保工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>地基基础工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>机电安装工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>装修装饰工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>城市及道路照明</strong>专业承包二级</div>
+            <div class="zc-item"><strong>公路路面工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>公路路基工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>河湖整治工程</strong>专业承包二级</div>
+            <div class="zc-item"><strong>起重设备安装</strong>专业承包二级</div>
+        </div>
+
+        <!-- 配套服务 -->
+        <h2 class="section-title mb-3">配套服务</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;" class="mb-3">
+            <div class="zc-card" style="border-left-color:#2E7D32;">
+                <h3 style="font-size:1.3rem;margin-bottom:0.8rem;color:#1a1a2e;">💰 造价咨询</h3>
+                <p style="color:#666;margin-bottom:0.5rem;">登记编号：ZJ202201614</p><p style="color:#666;margin-bottom:0.5rem;">登记日期：2022年07月08日</p><p style="color:#666;">诚信分：100 分</p>
+            </div>
+            <div class="zc-card" style="border-left-color:#1565C0;">
+                <h3 style="font-size:1.3rem;margin-bottom:0.8rem;color:#1a1a2e;">📝 招标代理</h3>
+                <p style="color:#666;margin-bottom:0.5rem;">登记编号：202600959</p><p style="color:#666;margin-bottom:0.5rem;">登记日期：2026年01月13日</p><p style="color:#666;">企业名称：四川晟光建设工程有限公司</p>
+            </div>
+        </div>
+
+        <!-- 三体系认证 -->
+        <h2 class="section-title mb-3">三体系认证</h2>
+        <div class="iso-card">
+            <div class="iso-grid">
+                <div class="iso-item"><h4>质量管理体系</h4><p>证书号：39323Q1601R0S</p><p>北京中环质安国际认证有限公司</p></div>
+                <div class="iso-item"><h4>环境管理体系</h4><p>证书号：39323E1373R0S</p><p>北京中环质安国际认证有限公司</p></div>
+                <div class="iso-item"><h4>职业健康安全管理体系</h4><p>证书号：39323S1349R0S</p><p>北京中环质安国际认证有限公司</p></div>
+            </div>
+        </div>
+
+        <!-- 安全生产许可证 -->
+        <div class="zc-card mb-3">
+            <h3 style="font-size:1.3rem;margin-bottom:0.8rem;color:#1a1a2e;">🛡️ 安全生产许可证</h3>
+            <p style="color:#666;margin-bottom:0.5rem;">证书号：(川)JZ安许证字[2019]011856</p>
+            <p style="color:#666;">发证机关：四川省住房和城乡建设厅</p>
+        </div>
+
+        <!-- 业务流程 -->
+        <section class="mb-3" style="background:#f8f9fb;border-radius:10px;padding:3rem 2rem;margin-top:3rem;">
+            <h2 class="section-title">业务流程</h2>
+            <div class="section-underline"></div>
+            <div class="process-steps">
+                <div class="ps-item"><div class="ps-num">1</div><h3 class="ps-title">需求对接</h3><p class="ps-desc">了解需求，明确范围</p></div>
+                <div class="ps-item"><div class="ps-num">2</div><h3 class="ps-title">方案制定</h3><p class="ps-desc">制定方案，明确费用</p></div>
+                <div class="ps-item"><div class="ps-num">3</div><h3 class="ps-title">合同签订</h3><p class="ps-desc">签订合同，明确权责</p></div>
+                <div class="ps-item"><div class="ps-num">4</div><h3 class="ps-title">施工执行</h3><p class="ps-desc">专业团队，严格质控</p></div>
+                <div class="ps-item"><div class="ps-num">5</div><h3 class="ps-title">质量验收</h3><p class="ps-desc">成果验收，交付完整</p></div>
+                <div class="ps-item"><div class="ps-num">6</div><h3 class="ps-title">售后服务</h3><p class="ps-desc">售后支持，长期合作</p></div>
+            </div>
+        </section>
+
+        <!-- 服务承诺 -->
+        <section>
+            <h2 class="section-title">服务承诺</h2>
+            <div class="section-underline"></div>
+            <div class="promise-grid">
+                <div class="promise-item"><div class="promise-icon">⏰</div><p class="promise-text">24 小时响应</p></div>
+                <div class="promise-item"><div class="promise-icon">👨‍🏫</div><p class="promise-text">专业团队服务</p></div>
+                <div class="promise-item"><div class="promise-icon">🎯</div><p class="promise-text">质量保障体系</p></div>
+                <div class="promise-item"><div class="promise-icon">❤️</div><p class="promise-text">售后无忧服务</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col"><h4>关于我们</h4><p>四川晟光建设工程有限公司，深耕建筑领域，具备 17 项施工资质，立足四川、辐射周边。</p></div>
+            <div class="footer-col"><h4>联系方式</h4><p>电话：19113216115</p><p>邮箱：7475021@qq.com</p><p>地址：汶川县威州镇桑坪路2号4幢3号</p></div>
+            <div class="footer-col"><h4>快速链接</h4><a href="index.html">返回首页</a><a href="culture.html">企业文化</a><a href="advantages.html">核心优势</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2018-2026 四川晟光建设工程有限公司. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        const h = document.getElementById('hamburger');
+        const n = document.getElementById('navLinks');
+        h.addEventListener('click', () => { h.classList.toggle('active'); n.classList.toggle('open'); });
+        n.querySelectorAll('a').forEach(l => l.addEventListener('click', () => { h.classList.remove('active'); n.classList.remove('open'); }));
+    </script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 四川晟光建设</title>
+    <meta name="description" content="四川晟光建设工程有限公司简介，企业发展历程、使命愿景、专业团队">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .intro-image {
+            width: 100%; height: 360px; border-radius: 10px;
+            background: linear-gradient(135deg, #e8e8e8, #f0f0f0);
+            display: flex; align-items: center; justify-content: center;
+            color: #bbb; font-size: 0.95rem;
+        }
+        .intro-text { font-size: 1rem; line-height: 2; color: #666; }
+        .mission-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;
+        }
+        .mission-card, .vision-card {
+            background: #fff; padding: 2.5rem; border-radius: 10px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.05); text-align: center;
+            border-top: 4px solid;
+            transition: transform 0.2s;
+        }
+        .mission-card { border-top-color: #E85D04; }
+        .vision-card { border-top-color: #2E7D32; }
+        .mission-card:hover, .vision-card:hover { transform: translateY(-3px); }
+        .mc-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .mc-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.8rem; color: #1a1a2e; }
+        .mc-text { font-size: 0.95rem; color: #888; line-height: 1.7; }
+        .phil-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;
+        }
+        .phil-item {
+            background: #fff; padding: 1.5rem; border-radius: 8px; text-align: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: transform 0.2s;
+        }
+        .phil-item:hover { transform: translateY(-2px); }
+        .phil-icon {
+            width: 56px; height: 56px; background: #FFF3E6; color: #E85D04;
+            border-radius: 50%; margin: 0 auto 0.8rem;
+            display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+        }
+        .phil-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; color: #1a1a2e; }
+        .phil-desc { font-size: 0.88rem; color: #888; line-height: 1.6; }
+        .team-text {
+            background: #fff; border-radius: 10px; padding: 2rem;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.05); font-size: 0.95rem; color: #666; line-height: 2;
+        }
+        .stats-band {
+            background: linear-gradient(135deg, #E85D04, #FFB703); border-radius: 10px;
+            padding: 2.5rem 2rem; color: #fff; text-align: center; margin-bottom: 3rem;
+        }
+        .sb-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .sb-num { font-size: 2.2rem; font-weight: 800; }
+        .sb-label { font-size: 0.9rem; opacity: 0.9; margin-top: 0.2rem; }
+        @media (max-width: 768px) {
+            .sb-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">SG</span>晟光建设
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html" class="active">公司简介</a></li>
+                <li><a href="culture.html">企业文化</a></li>
+                <li><a href="services.html">业务范围</a></li>
+                <li><a href="advantages.html">核心优势</a></li>
+                <li><a href="cases.html">成功案例</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div>
+            <h1 class="page-title">关于晟光建设</h1>
+            <p class="page-subtitle">深耕建筑领域，立足四川，辐射周边</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="mb-3">
+            <h2 class="section-title">公司简介</h2>
+            <div class="section-underline"></div>
+            <div class="split-layout">
+                <div class="intro-image">公司形象照（待替换）</div>
+                <div class="intro-text">
+                    <p>四川晟光建设相信，每一块砖瓦都有温度，每一个工程都承载着生活的理想，与城市共生长，与美好共前行。</p>
+                    <br>
+                    <p>四川晟光建设工程有限公司深耕建筑领域，立足四川本土、辐射周边，融合行业特质与企业初心，构建了兼具责任担当、匠心精神与发展活力的企业文化体系，既是全体晟光人共同遵循的价值准则，也是企业行稳致远的核心竞争力，助力企业在城市建设浪潮中凝聚力量、逐光前行。</p>
+                    <br>
+                    <p>自成立以来，晟光建设始终坚守建筑业初心，深耕四川省内市场，近五年累计中标金额达 1 亿元，覆盖住宅房屋建筑、市政公用工程、公路工程、园林绿化等多个领域，单次最大中标金额达 2039.56 万元。公司始终坚持合规经营，截至目前，无失信信息、被执行信息等司法风险，树立了良好的企业信用形象。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-3">
+            <h2 class="section-title">发展历程</h2>
+            <div class="section-underline"></div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-content"><div class="timeline-year">2018年</div><h3 class="timeline-title">初心启航，筑牢根基</h3><p class="timeline-desc">12月5日正式成立，原名"四川拓蜀建业建设工程有限公司"，在汶川县市场监督管理局登记注册，注册资本 1000 万元，聚焦核心建筑业务，搭建基础管理体系。</p></div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content"><div class="timeline-year">2020年</div><h3 class="timeline-title">布局区域，拓展边界</h3><p class="timeline-desc">3月20日设立成都分公司，逐步从汶川向成都及周边延伸。全年中标 8 个项目，中标总额 892.25 万元。</p></div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content"><div class="timeline-year">2022年</div><h3 class="timeline-title">股权优化，业绩突破</h3><p class="timeline-desc">完成投资人变更，廖勇军成为实际控制人（持股 80%）。全年中标 5 个项目，中标总额增长至 4026.87 万元。</p></div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content"><div class="timeline-year">2023年</div><h3 class="timeline-title">稳步深耕，口碑初立</h3><p class="timeline-desc">中标项目增至 9 个，总额 超过 3000 万元。注重团队建设，注册建造师达 26 名。10 项软件著作权集中登记。</p></div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content"><div class="timeline-year">2025年</div><h3 class="timeline-title">品牌焕新，迈入新阶段</h3><p class="timeline-desc">6月10日正式更名"四川晟光建设工程有限公司"，法定代表人变更为刘磊。全年中标项目数量创新高，品牌影响力大幅提升。</p></div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-3">
+            <h2 class="section-title">使命与愿景</h2>
+            <div class="section-underline"></div>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mc-icon">🎯</div>
+                    <h3 class="mc-title">企业使命</h3>
+                    <p class="mc-text">筑精品工程，筑美好未来。我们不仅是钢筋水泥的建造者，更是美好生活的筑造者，以专业力量赋能城市发展，以优质工程回馈社会信任，为客户创造价值、为员工搭建平台、为城市增添光彩。</p>
+                </div>
+                <div class="vision-card">
+                    <div class="mc-icon">🚀</div>
+                    <h3 class="mc-title">企业愿景</h3>
+                    <p class="mc-text">成为区域领先、行业标杆的精品建设企业，打造客户信赖、员工自豪、社会尊敬的建筑品牌。秉持"精工筑业、守正创新"的发展理念，深耕绿色建筑、智能建造领域，与城市共生长、与时代共进步。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-3">
+            <h2 class="section-title">经营理念</h2>
+            <div class="section-underline"></div>
+            <div class="phil-grid">
+                <div class="phil-item"><div class="phil-icon">📈</div><h3 class="phil-title">以质量求生存</h3><p class="phil-desc">质量是企业的生命，安全是生命的保障</p></div>
+                <div class="phil-item"><div class="phil-icon">🤝</div><h3 class="phil-title">以信誉求发展</h3><p class="phil-desc">信守承诺，坚守底线，以诚信赢得市场</p></div>
+                <div class="phil-item"><div class="phil-icon">❤️</div><h3 class="phil-title">以客户为中心</h3><p class="phil-desc">将客户需求放在首位，提供优质、高效、贴心的服务</p></div>
+                <div class="phil-item"><div class="phil-icon">👥</div><h3 class="phil-title">以员工为根本</h3><p class="phil-desc">重视员工价值，搭建成长平台，实现共同发展</p></div>
+            </div>
+        </section>
+
+        <section class="mb-3">
+            <h2 class="section-title">团队概况</h2>
+            <div class="section-underline"></div>
+            <div class="team-text">
+                <p><strong>法定代表人：</strong>刘磊（2025年6月起任职）</p>
+                <p><strong>实际控制人：</strong>廖勇军（持股 80%，自 2022 年起）</p>
+                <p><strong>注册建造师：</strong>26 名，全部为二级建造师，覆盖 11 个专业</p>
+                <p><strong>持证人员：</strong>11 人持有 82 本有效证书，涵盖三类人员、招标从业人员、造价人员等</p>
+            </div>
+        </section>
+
+        <section class="stats-band">
+            <div class="sb-grid">
+                <div><div class="sb-num">17 项</div><div class="sb-label">施工资质</div></div>
+                <div><div class="sb-num">约 1 亿</div><div class="sb-label">近五年中标总额</div></div>
+                <div><div class="sb-num">26 名</div><div class="sb-label">注册建造师</div></div>
+                <div><div class="sb-num">三体系</div><div class="sb-label">认证</div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col"><h4>关于我们</h4><p>四川晟光建设工程有限公司，深耕建筑领域，具备 17 项施工资质，立足四川、辐射周边。</p></div>
+            <div class="footer-col"><h4>联系方式</h4><p>电话：19113216115</p><p>邮箱：7475021@qq.com</p><p>地址：汶川县威州镇桑坪路2号4幢3号</p></div>
+            <div class="footer-col"><h4>快速链接</h4><a href="index.html">返回首页</a><a href="services.html">业务范围</a><a href="advantages.html">核心优势</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2018-2026 四川晟光建设工程有限公司. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        const h = document.getElementById('hamburger');
+        const n = document.getElementById('navLinks');
+        h.addEventListener('click', () => { h.classList.toggle('active'); n.classList.toggle('open'); });
+        n.querySelectorAll('a').forEach(l => l.addEventListener('click', () => { h.classList.remove('active'); n.classList.remove('open'); }));
+    </script>
+</body>
+</html>

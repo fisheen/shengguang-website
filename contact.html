@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 四川晟光建设</title>
+    <meta name="description" content="四川晟光建设工程有限公司联系方式，欢迎垂询合作">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .contact-info {
+            background: #fff; border-radius: 10px; padding: 2rem;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+        }
+        .info-item {
+            display: flex; align-items: flex-start; gap: 1rem; padding: 1rem;
+            background: #f8f9fb; border-radius: 8px; margin-bottom: 1rem; transition: transform 0.2s;
+        }
+        .info-item:hover { transform: translateX(6px); background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .info-icon {
+            width: 44px; height: 44px; background: #E85D04; color: #fff; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;
+        }
+        .info-body h4 { font-size: 0.95rem; color: #1a1a2e; margin-bottom: 0.2rem; }
+        .info-body p { font-size: 0.88rem; color: #888; line-height: 1.7; }
+        .contact-form {
+            background: #fff; border-radius: 10px; padding: 2rem;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+        }
+        .success-msg { display: none; background: #2E7D32; color: #fff; padding: 0.8rem; border-radius: 6px; margin-bottom: 1rem; text-align: center; font-size: 0.9rem; }
+        .map-box {
+            height: 320px; border-radius: 10px; margin-top: 3rem;
+            background: linear-gradient(135deg, #e8e8e8, #f0f0f0);
+            display: flex; align-items: center; justify-content: center; color: #bbb; font-size: 0.95rem;
+        }
+        @media (max-width: 768px) { .contact-layout { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span class="logo-mark">SG</span>晟光建设</a>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">公司简介</a></li>
+                <li><a href="culture.html">企业文化</a></li>
+                <li><a href="services.html">业务范围</a></li>
+                <li><a href="advantages.html">核心优势</a></li>
+                <li><a href="cases.html">成功案例</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div>
+            <h1 class="page-title">联系我们</h1>
+            <p class="page-subtitle">真诚期待与您合作共赢</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="contact-layout mb-3">
+            <!-- 联系信息 -->
+            <div class="contact-info">
+                <h2 class="section-title" style="text-align:left;margin-bottom:1.5rem;">联系方式</h2>
+                <div class="info-item">
+                    <div class="info-icon">🏢</div>
+                    <div class="info-body">
+                        <h4>公司名称</h4>
+                        <p>四川晟光建设工程有限公司<br>Sichuan Shengguang Construction Engineering Co., Ltd.</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-body">
+                        <h4>注册地址</h4>
+                        <p>汶川县威州镇桑坪路2号4幢3号</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🏙️</div>
+                    <div class="info-body">
+                        <h4>成都分公司</h4>
+                        <p>四川省成都市成华区成华大道杉板桥路1号栋32层3206号</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-body">
+                        <h4>联系电话</h4>
+                        <p>19113216115</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-body">
+                        <h4>电子邮箱</h4>
+                        <p>7475021@qq.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📋</div>
+                    <div class="info-body">
+                        <h4>统一社会信用代码</h4>
+                        <p>91513221MA68UN3X02</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 联系表单 -->
+            <div class="contact-form">
+                <h2 class="section-title" style="text-align:left;margin-bottom:1.5rem;">在线咨询</h2>
+                <div class="success-msg" id="successMsg">✅ 感谢您的留言！我们会尽快与您联系。</div>
+                <form id="contactForm">
+                    <div class="form-group"><label for="name">您的姓名 *</label><input type="text" id="name" class="form-control" required></div>
+                    <div class="form-group"><label for="company">公司名称</label><input type="text" id="company" class="form-control"></div>
+                    <div class="form-group"><label for="phone">联系电话 *</label><input type="tel" id="phone" class="form-control" required></div>
+                    <div class="form-group"><label for="email">电子邮箱</label><input type="email" id="email" class="form-control"></div>
+                    <div class="form-group">
+                        <label for="service">服务类型</label>
+                        <select id="service" class="form-control">
+                            <option value="">请选择服务类型</option>
+                            <option value="building">建筑工程</option>
+                            <option value="highway">公路工程</option>
+                            <option value="municipal">市政公用</option>
+                            <option value="water">水利水电</option>
+                            <option value="cost">造价咨询</option>
+                            <option value="tender">招标代理</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="message">留言内容 *</label><textarea id="message" class="form-control" required placeholder="请详细描述您的需求..."></textarea></div>
+                    <button type="submit" class="submit-btn">提交咨询</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- 地图（待替换为真实百度地图 iframe） -->
+        <div class="map-box">📍 公司位置地图（待嵌入百度地图）</div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col"><h4>关于我们</h4><p>四川晟光建设工程有限公司，深耕建筑领域，具备 17 项施工资质，立足四川、辐射周边。</p></div>
+            <div class="footer-col"><h4>联系方式</h4><p>电话：19113216115</p><p>邮箱：7475021@qq.com</p><p>地址：汶川县威州镇桑坪路2号4幢3号</p></div>
+            <div class="footer-col"><h4>快速链接</h4><a href="index.html">返回首页</a><a href="services.html">业务范围</a><a href="advantages.html">核心优势</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2018-2026 四川晟光建设工程有限公司. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        const h = document.getElementById('hamburger');
+        const n = document.getElementById('navLinks');
+        h.addEventListener('click', () => { h.classList.toggle('active'); n.classList.toggle('open'); });
+        n.querySelectorAll('a').forEach(l => l.addEventListener('click', () => { h.classList.remove('active'); n.classList.remove('open'); }));
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('successMsg').style.display = 'block';
+            this.reset();
+            setTimeout(() => { document.getElementById('successMsg').style.display = 'none'; }, 3000);
+        });
+    </script>
+</body>
+</html>
