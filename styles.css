@@ -352,3 +352,59 @@ textarea.form-control { resize: vertical; min-height: 100px; }
     .timeline-dot { left: 20px; }
     .case-grid { grid-template-columns: 1fr; }
 }
+
+/* === 新增：V2.1 优化 === */
+
+/* 浮动联系按钮 */
+.float-contact {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 999;
+  display: flex; flex-direction: column; gap: 0.6rem;
+}
+.float-contact a {
+  width: 50px; height: 50px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 1.1rem; text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s; position: relative;
+}
+.float-contact a:hover { transform: scale(1.1); }
+.float-contact .btn-phone { background: #E85D04; }
+.float-contact .btn-wechat-float { background: #07C160; }
+.float-contact .btn-tip {
+  position: absolute; right: 60px; top: 50%; transform: translateY(-50%);
+  background: #fff; color: #333; padding: 0.4rem 0.8rem; border-radius: 4px;
+  font-size: 0.8rem; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  opacity: 0; pointer-events: none; transition: opacity 0.3s;
+}
+.float-contact a:hover .btn-tip { opacity: 1; }
+
+/* 二维码占位 */
+.wechat-qr-wrap {
+  display: flex; align-items: center; gap: 2rem;
+  justify-content: center; flex-wrap: wrap; margin-top: 1.5rem;
+}
+.wechat-qr-box {
+  width: 130px; height: 130px; border: 2px dashed #bbb;
+  border-radius: 8px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  background: #fafafa; color: #999; font-size: 0.8rem; gap: 0.2rem;
+}
+.wechat-qr-box .qr-icon { font-size: 2rem; }
+.wechat-qr-text { font-size: 0.85rem; color: #888; line-height: 1.6; }
+
+/* Hero 底纹增强 */
+.hero { position: relative; }
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0px, transparent 40px, rgba(255,255,255,0.04) 40px, rgba(255,255,255,0.04) 41px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 40px, rgba(255,255,255,0.04) 40px, rgba(255,255,255,0.04) 41px);
+  pointer-events: none; z-index: 0;
+}
+.hero-content { position: relative; z-index: 1; }
+
+@media (max-width: 480px) {
+  .float-contact { bottom: 1rem; right: 1rem; }
+  .float-contact a { width: 42px; height: 42px; font-size: 0.9rem; }
+  .wechat-qr-wrap { flex-direction: column; text-align: center; }
+}
